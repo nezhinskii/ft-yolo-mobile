@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+temp/
+*.log
+*.pt
+*.weights
+results/
+data/
+app/
+val_results/
+*.mp4
+*.jpg
+*.png
+.git
+.gitignore
