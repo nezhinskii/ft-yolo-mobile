@@ -1,0 +1,6 @@
+[submodule "ultralytics"]
+	path = ultralytics
+	url = https://github.com/ultralytics/ultralytics
+[submodule "yolo-flutter-app"]
+	path = yolo-flutter-app
+	url = https://github.com/ultralytics/yolo-flutter-app.git
